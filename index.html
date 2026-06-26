@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Mar | A Loving Hug</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Parisienne&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="scene">
+    <div class="glow-layer"></div>
+    <div class="floating-magic"></div>
+    <div class="butterfly" id="butterfly"></div>
+    <div class="cursor-sparkle" id="cursorSparkle"></div>
+  </div>
+
+  <main class="page">
+    <section class="hero section" id="hero">
+      <div class="hero-card glass-card">
+        <div class="hero-top">
+          <span class="hero-badge">For Mar</span>
+          <div class="hero-hearts">❤️✨</div>
+        </div>
+        <h1>Hey, Mar ❤️</h1>
+        <p class="hero-subtitle">I know yesterday wasn’t easy, so I made something just for you. I hope it reminds you how incredibly loved you are.</p>
+        <button class="primary-btn" id="beginBtn">Begin ✨</button>
+        <div class="music-control">
+          <a class="secondary-btn" id="musicToggle" href="https://youtu.be/WI6UM38QdsI?si=rVgIwrBdmAsdj-Ti" target="_blank" rel="noopener noreferrer">Open for a gentle kind of music 🎧</a>
+          <span class="music-hint">Open the song link to play it in YouTube.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section glass-card" id="warmHug">
+      <h2>A Warm Hug</h2>
+      <div class="typing-box">
+        <p id="warmHugText"></p>
+      </div>
+    </section>
+
+    <section class="section glass-card" id="bloomSection">
+      <div class="section-head">
+        <h2>Bloom for Me 🌸</h2>
+        <button class="primary-btn" id="bloomBtn">Click me 🌸</button>
+      </div>
+      <div class="flower-scene">
+        <div class="flower" id="flower">
+          <div class="petal petal1"></div>
+          <div class="petal petal2"></div>
+          <div class="petal petal3"></div>
+          <div class="petal petal4"></div>
+          <div class="petal petal5"></div>
+          <div class="flower-center"></div>
+        </div>
+      </div>
+      <p class="section-message" id="bloomMessage"></p>
+    </section>
+
+    <section class="section glass-card" id="heartSection">
+      <div class="section-head">
+        <h2>A Little Reminder ❤️</h2>
+        <button class="primary-btn" id="openHeartBtn">Open this ❤️</button>
+      </div>
+      <div class="heart-locket" id="heartLocket">
+        <div class="heart-front"></div>
+        <div class="heart-back"></div>
+        <div class="heart-message" id="heartMessage">
+          <p>Mar, you are stronger than you realize.</p>
+          <p>You’ve survived every hard day before this one.</p>
+          <p>I’m so proud of you.</p>
+          <p>And I’ll always be here for you.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section glass-card" id="smileSection">
+      <div class="section-head">
+        <h2>Smile Button 😊</h2>
+        <button class="primary-btn" id="smileBtn">Need a smile?</button>
+      </div>
+      <div class="message-reveal" id="smileMessage">Your next smile is waiting...</div>
+    </section>
+
+    <section class="section glass-card" id="virtualHug">
+      <div class="section-head">
+        <h2>A Virtual Hug 🤍</h2>
+        <button class="primary-btn" id="hugBtn">Receive a hug</button>
+      </div>
+      <div class="hug-frame">
+        <div class="arm left-arm"></div>
+        <div class="arm right-arm"></div>
+      </div>
+      <p class="section-message" id="hugMessage">Close your eyes for a second,  Imagine I’m hugging you as tightly as I can. ❤️</p>
+    </section>
+
+    <section class="section glass-card" id="reasonsSection">
+      <div class="section-head">
+        <h2>Reasons I Love You</h2>
+        <button class="primary-btn" id="reasonBtn">Reveal another reason</button>
+      </div>
+      <div class="reason-box" id="reasonBox">Every reason is written with love.</div>
+    </section>
+
+    
+
+    <section class="section glass-card" id="letterSection">
+      <h2>A Letter From Me</h2>
+      <div class="letter-card" id="letterCard">
+        <p>Dear miss attude_princess Mar,</p>
+        <p>I wish you could see how im in love w u . You don’t have to be perfect, and it’s okay to have bad days. They do not define how beautiful and strong you are.</p>
+        <p>. You deserve every softness: rest, peace, joy, and a world that celebrates you.</p>
+        <p>I’ll always stand beside you, no matter what. When today feels heavy, remember that I love you deeply and I’m here to hold you through it.</p>
+        <p>With all my love,</p>
+        <p><strong>3loshi Always ❤️</strong></p>
+      </div>
+    </section>
+
+    <section class="section final-section" id="finalSection">
+      <div class="night-sky">
+        <div class="stars" id="starField"></div>
+        <div class="final-text glass-card">
+          <p>Mar…</p>
+          <p>No matter how difficult today felt…</p>
+          <p>Tomorrow is another chance to smile.</p>
+          <p>You don’t have to carry everything alone.</p>
+          <p>I’ll always be here to remind you how amazing you are.</p>
+          <p>You’re stronger than you know, kinder than you realize, and more loved than you can imagine.</p>
+          <p><strong>I love you,  Always. ❤️</strong></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="overlay" id="imageOverlay">
+    <button class="overlay-close" id="overlayClose">×</button>
+    <img id="overlayImage" alt="Memory enlarged" />
+  </div>
+
+  <iframe width="0" height="0" style="display:none;" src="https://www.youtube.com/embed/WI6UM38QdsI?autoplay=1&mute=1&playsinline=1" allow="autoplay"></iframe>
+  <script src="script.js"></script>
+</body>
+</html>
